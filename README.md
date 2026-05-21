@@ -1,29 +1,19 @@
 # Utilities Hub
 
-A React + Vite GitHub Pages utilities website.
-
-## Features
-
-- Image to PDF
-- PDF Compressor
-- Image Resizer
-- QR Generator
-- Password Generator
-- Unit Converter
-- Text Utilities
-- JSON Formatter
-- Base64 Encoder
-- Language Converter
+React + Vite + Tailwind CSS utilities website deployable to GitHub Pages.
 
 ## Install
 
-```bash
 npm install
+
+## Run
+
 npm run dev
-```
+
+## Build
+
+npm run build
 
 ## Deploy
 
-```bash
 npm run deploy
-```
